@@ -1,0 +1,31 @@
+## Visual Studio / .NET
+bin/
+obj/
+out/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+## 发布产物（通过 GitHub Releases 分发，不入源码库）
+publish*/
+dist/
+*.exe
+*.pdb
+
+## 本地缓存与 AI 工作区
+cache/
+.workbuddy/

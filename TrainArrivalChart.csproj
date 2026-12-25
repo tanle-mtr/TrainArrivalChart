@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>TrainArrivalChart</AssemblyName>
+    <RootNamespace>TrainArrivalChart</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>列车到站时间图生成器</Product>
+    <Description>基于 12306 实时数据的列车到站/到发时间图专用制作工具</Description>
+    <Authors>tanle-mtr</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/tanle-mtr/TrainArrivalChart</RepositoryUrl>
+    <PublishTrimmed>false</PublishTrimmed>
+    <PublishReadyToRun>false</PublishReadyToRun>
+  </PropertyGroup>
+
+</Project>
