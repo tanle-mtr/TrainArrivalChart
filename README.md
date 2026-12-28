@@ -1,7 +1,7 @@
 # 列车到站时间图生成器（TrainArrivalChart）
 
 <p align="center">
-  <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/License-MITNC--1.1-red.svg" alt="MIT License"/>
   <img src="https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet" alt=".NET 8"/>
   <a href="https://github.com/tanle-mtr/TrainArrivalChart/releases"><img src="https://img.shields.io/badge/Download-Releases-blue?style=for-the-badge" alt="Releases"/></a>
 </p>
